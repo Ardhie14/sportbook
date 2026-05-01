@@ -1,0 +1,25 @@
+# File .gitignore untuk SportBook
+
+# Database config (jangan upload kredensial database)
+config/db.php
+
+# Uploaded files (bukti pembayaran)
+uploads/bukti_pembayaran/*
+
+# Log files
+*.log
+error_log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# Backup files
+*.bak
+*.sql.bak
+*.old
